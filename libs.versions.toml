@@ -1,6 +1,6 @@
 [versions]
 jooq = "3.21.10"
-flyway = "13.13.0"
+flyway = "13.15.0"
 testcontainers = "2.0.5"
 jna = "5.19.1"
 

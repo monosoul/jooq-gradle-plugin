@@ -18,7 +18,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
-          java-version: '21'
+          java-version: '25'
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v6
       - name: Run tests
@@ -55,7 +55,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
-          java-version: '21'
+          java-version: '25'
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v6
       - name: Run artifact tests
@@ -83,6 +83,6 @@ jobs:
       - name: Semantic Release
         uses: cycjimmy/semantic-release-action@v8.1.4
         with:
-          semantic_version: 26.0.1
+          semantic_version: 26.0.3
         env:
           GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
